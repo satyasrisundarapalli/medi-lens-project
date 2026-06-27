@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/medi-lens-project/static/css/main.f8fc6ee4.css",
+    "main.js": "/medi-lens-project/static/js/main.6aa74d8d.js",
+    "index.html": "/medi-lens-project/index.html",
+    "main.f8fc6ee4.css.map": "/medi-lens-project/static/css/main.f8fc6ee4.css.map",
+    "main.6aa74d8d.js.map": "/medi-lens-project/static/js/main.6aa74d8d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8fc6ee4.css",
+    "static/js/main.6aa74d8d.js"
+  ]
+}
